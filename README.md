@@ -3,6 +3,7 @@
 
 <div align="center">
 
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:005F73,100:00FF9C&amp;height=230&amp;section=header&amp;text=ISHTIAQUE.EXE&amp;fontSize=55&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Development%20%7C%20DevOps&amp;descAlignY=60&amp;descSize=18" alt="Hero Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=00FF9C&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Initializing+System...;Welcome+to+My+Digital+Workspace;Software+Development+Enthusiast;Exploring+DevOps+and+Automation;Build.+Automate.+Deploy.+Repeat." alt="Typing Animation" />
