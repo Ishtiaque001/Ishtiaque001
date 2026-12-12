@@ -1,3 +1,19 @@
+
+<div align="center">
+
+  <img src="./assets/ascii-portrait.gif" width="100%" alt="Animated ASCII Portrait" />
+
+  <details>
+    <summary>View Static ASCII Portrait</summary>
+    <img src="./assets/ascii-portrait.png" width="90%" alt="Static ASCII Portrait" />
+  </details>
+
+</div>
+
+---
+
+
+
 # 💫 About Me:
 🔭 I’m currently participating in Nasa Space App Challenge <br>👯 I’m looking to collaborate on projects<br>🌱 I’m currently learning full stack development<br>
 
@@ -20,5 +36,25 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=Ishtiaque001&icon=0&color=0)](https://visitcount.itsvg.in)
+
+
+
+---
+
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake.svg"
+    width="100%" alt="Contribution Snake" />
+</picture>
+
+</div>
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
