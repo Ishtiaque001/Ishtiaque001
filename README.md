@@ -42,6 +42,8 @@
 
 <sub>SEC.01 // DEVELOPER IDENTITY</sub>
 
+<img src="./assets/identity-card.svg" width="100%" alt="Developer Identity Card" />
+
 # THE HUMAN BEHIND THE CODE.
 
 ```text
