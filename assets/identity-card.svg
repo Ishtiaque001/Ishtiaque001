@@ -1,0 +1,85 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#0F1E2A"/>
+      <stop offset="1" stop-color="#092B2B"/>
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FF9C"/>
+      <stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bgGrad)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="20" stroke="url(#lineGrad)" stroke-width="2"/>
+
+  <!-- Decorative lines -->
+  <line x1="40" y1="70" x2="1160" y2="70" stroke="#163040" stroke-width="1"/>
+  <line x1="40" y1="340" x2="1160" y2="340" stroke="#163040" stroke-width="1"/>
+
+  <!-- Left panel -->
+  <text x="60" y="55" fill="#00FF9C" font-family="monospace" font-size="18">SEC.01 // DEVELOPER IDENTITY</text>
+  <text x="60" y="110" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">
+    ISHTIAQUE MAHMUD
+  </text>
+  <text x="60" y="145" fill="#8BE9D2" font-family="monospace" font-size="22">
+    SOFTWARE DEVELOPMENT • DEVOPS LEARNER
+  </text>
+
+  <text x="60" y="195" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="19">
+    Building software, exploring automation,
+  </text>
+  <text x="60" y="223" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="19">
+    and learning how modern systems move
+  </text>
+  <text x="60" y="251" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="19">
+    from development to deployment.
+  </text>
+
+  <!-- Right info panel -->
+  <rect x="720" y="95" width="420" height="190" rx="18" fill="#0B141D" stroke="#1E4253" stroke-width="1.5"/>
+
+  <text x="745" y="130" fill="#00FF9C" font-family="monospace" font-size="18">$ profile.json</text>
+
+  <text x="745" y="165" fill="#FFFFFF" font-family="monospace" font-size="16">{</text>
+  <text x="765" y="190" fill="#C9D1D9" font-family="monospace" font-size="16">"focus": "Software Development",</text>
+  <text x="765" y="215" fill="#C9D1D9" font-family="monospace" font-size="16">"learning": "DevOps Fundamentals",</text>
+  <text x="765" y="240" fill="#C9D1D9" font-family="monospace" font-size="16">"status": "Continuous Learning"</text>
+  <text x="745" y="265" fill="#FFFFFF" font-family="monospace" font-size="16">}</text>
+
+  <!-- Status chips -->
+  <rect x="60" y="295" width="180" height="34" rx="17" fill="#10241E" stroke="#00FF9C"/>
+  <text x="150" y="317" text-anchor="middle" fill="#00FF9C" font-family="monospace" font-size="15">STATUS: ONLINE</text>
+
+  <rect x="255" y="295" width="220" height="34" rx="17" fill="#10202A" stroke="#00D9FF"/>
+  <text x="365" y="317" text-anchor="middle" fill="#00D9FF" font-family="monospace" font-size="15">MISSION: BUILD & LEARN</text>
+
+  <rect x="490" y="295" width="190" height="34" rx="17" fill="#1B1824" stroke="#89A6FF"/>
+  <text x="585" y="317" text-anchor="middle" fill="#B8C7FF" font-family="monospace" font-size="15">MODE: ENGINEERING</text>
+
+  <!-- Bottom skill chips -->
+  <rect x="60" y="360" width="90" height="28" rx="14" fill="#0F1D1A" stroke="#1E6A57"/>
+  <text x="105" y="378" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">React</text>
+
+  <rect x="160" y="360" width="90" height="28" rx="14" fill="#0F1D1A" stroke="#1E6A57"/>
+  <text x="205" y="378" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">Next.js</text>
+
+  <rect x="260" y="360" width="110" height="28" rx="14" fill="#0F1D1A" stroke="#1E6A57"/>
+  <text x="315" y="378" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">TypeScript</text>
+
+  <rect x="380" y="360" width="85" height="28" rx="14" fill="#0F1D1A" stroke="#1E6A57"/>
+  <text x="422" y="378" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">Linux</text>
+
+  <rect x="475" y="360" width="95" height="28" rx="14" fill="#0F1D1A" stroke="#1E6A57"/>
+  <text x="522" y="378" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">Docker</text>
+
+  <rect x="580" y="360" width="145" height="28" rx="14" fill="#0F1D1A" stroke="#1E6A57"/>
+  <text x="652" y="378" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">GitHub Actions</text>
+
+  <!-- Side decoration -->
+  <circle cx="1090" cy="55" r="8" fill="#00FF9C"/>
+  <circle cx="1115" cy="55" r="8" fill="#00D9FF"/>
+  <circle cx="1140" cy="55" r="8" fill="#89A6FF"/>
+</svg>
