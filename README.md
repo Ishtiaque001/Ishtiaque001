@@ -1,60 +1,405 @@
 
+<!-- ISHTIAQUE.EXE // DEVELOPER & DEVOPS LAB -->
+
 <div align="center">
 
-  <img src="./assets/ascii-portrait.gif" width="100%" alt="Animated ASCII Portrait" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F73,100:00FF9C&height=230&section=header&text=ISHTIAQUE.EXE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20DevOps&descAlignY=60&descSize=18" alt="Hero Banner" />
 
-  <details>
-    <summary>View Static ASCII Portrait</summary>
-    <img src="./assets/ascii-portrait.png" width="90%" alt="Static ASCII Portrait" />
-  </details>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Initializing+System...;Welcome+to+My+Digital+Workspace;Software+Development+Enthusiast;Exploring+DevOps+and+Automation;Build.+Automate.+Deploy.+Repeat." alt="Typing Animation" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF9C?style=for-the-badge&labelColor=0D1117" />
+
+<img src="https://komarev.com/ghpvc/?username=Ishtiaque001&color=00b894&style=for-the-badge&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+<sub>SEC.00 // DIGITAL IDENTITY INITIALIZED</sub>
+
+<br/><br/>
+
+<img src="./assets/ascii-portrait.gif" width="85%" alt="Animated ASCII Portrait" />
+
+<br/>
+
+<sub>MY IDENTITY, RENDERED THROUGH CODE.</sub>
+
+<br/><br/>
+
+<details>
+<summary><code>[ VIEW STATIC ASCII PORTRAIT ]</code></summary>
+
+<br/>
+
+<img src="./assets/ascii-portrait.png" width="85%" alt="Static ASCII Portrait" />
+
+</details>
 
 </div>
 
 ---
 
+<sub>SEC.01 // DEVELOPER IDENTITY</sub>
 
+# THE HUMAN BEHIND THE CODE.
 
-# 💫 About Me:
-🔭 I’m currently participating in Nasa Space App Challenge <br>👯 I’m looking to collaborate on projects<br>🌱 I’m currently learning full stack development<br>
+```text
+$ whoami
 
+Name       : Ishtiaque Mahmud
+Focus      : Software Development
+Learning   : DevOps Fundamentals
+Mindset    : Continuous Improvement
+Status     : ONLINE
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]
-(https://www.linkedin.com/in/ishtiaque-mahmud/))) 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ishtiaque001&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Ishtiaque001&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ishtiaque001&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+$ current_mission
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+> Build useful software.
+> Explore infrastructure and automation.
+> Learn something new every day.
+```
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ishtiaque001&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I am passionate about software development,
+problem-solving, and understanding how applications
+move from development to production.
+
+- Exploring full-stack development.
+- Currently learning DevOps fundamentals.
+- Interested in automation and CI/CD.
+- Open to collaboration and innovative projects.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ishtiaque001&icon=0&color=0)](https://visitcount.itsvg.in)
 
+<sub>SEC.02 // TECHNOLOGY ARSENAL</sub>
 
+# MY ENGINEERING TOOLKIT.
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,ts,php&theme=dark" alt="Languages" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs&theme=dark" alt="Frontend" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,npm&theme=dark" alt="Backend" />
+
+### Database & Data Technologies
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/SQL_SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,powershell,arduino&theme=dark" alt="Tools" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/OPENGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
+
+<img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+
+</div>
 
 ---
 
-## Contribution Snake
+<sub>SEC.03 // INFRASTRUCTURE & AUTOMATION</sub>
+
+# THE DEVOPS LABORATORY.
+
+> Beyond writing code — exploring how software is
+> built, tested, automated, deployed and maintained.
+
+<div align="center">
+
+### Current Learning Stack
+
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,githubactions&theme=dark" alt="DevOps Learning" />
+
+### Future Learning Goals
+
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,jenkins,aws,nginx,prometheus,grafana&theme=dark" alt="Future Learning" />
+
+</div>
+
+```text
+DEVOPS_LEARNING_ROADMAP
+==========================================
+Linux & Operating Systems    [ LEARNING ]
+Networking Fundamentals      [ LEARNING ]
+Git & Version Control        [ LEARNING ]
+Shell Scripting              [ EXPLORING ]
+Docker & Containers          [ PLANNED ]
+CI/CD Pipelines              [ EXPLORING ]
+Cloud Infrastructure         [ PLANNED ]
+Kubernetes                   [ PLANNED ]
+Infrastructure as Code       [ PLANNED ]
+Monitoring & Observability   [ PLANNED ]
+==========================================
+STATUS: CONTINUOUS LEARNING
+```
+
+### Software Delivery Lifecycle
+
+```mermaid
+flowchart LR
+    A[CODE] --> B[BUILD]
+    B --> C[TEST]
+    C --> D[PACKAGE]
+    D --> E[DEPLOY]
+    E --> F[MONITOR]
+    F -. Feedback .-> A
+
+    classDef pipeline fill:#0D1117,stroke:#00FF9C,color:#FFFFFF
+    class A,B,C,D,E,F pipeline
+```
+
+---
+
+<sub>SEC.04 // PROJECT EXHIBITION ARCHIVE</sub>
+
+# FROM IDEAS TO IMPLEMENTATION.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<code>01 // MONITORING PLATFORM</code>
+
+<h3>E-Rickshaw Monitoring & Control</h3>
+
+<p>A project focused on E-Rickshaw monitoring and control.</p>
+
+<a href="https://github.com/Ishtiaque001/E-Rickshaw-Monitoring-and-Control-Platform">
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<code>02 // PERSONAL PORTFOLIO</code>
+
+<h3>Developer Portfolio</h3>
+
+<p>My personal portfolio and developer identity on the web.</p>
+
+<a href="https://github.com/Ishtiaque001/Portfolio">
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<code>03 // SOFTWARE APPLICATION</code>
+
+<h3>Car Rental System</h3>
+
+<p>A software project centered around a car rental system.</p>
+
+<a href="https://github.com/Ishtiaque001/Car-Rental-System">
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<code>04 // SIMULATION</code>
+
+<h3>Project Simulator G5</h3>
+
+<p>A simulation-focused development project.</p>
+
+<a href="https://github.com/Ishtiaque001/project_simulator_G5">
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<code>05 // WEB ENGINEERING</code>
+
+<h3>Advanced Web Technology</h3>
+
+<p>Exploring advanced web development concepts.</p>
+
+<a href="https://github.com/Ishtiaque001/Advance-WebTech">
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<code>06 // ENGINEERING LAB</code>
+
+<h3>Software Laboratory</h3>
+
+<p>A collection of software development exercises and experiments.</p>
+
+<a href="https://github.com/Ishtiaque001/software-lab">
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Ishtiaque001?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" />
+</a>
+
+</div>
+
+---
+
+<sub>SEC.05 // LIVE SYSTEM TELEMETRY</sub>
+
+# GITHUB PERFORMANCE MATRIX.
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/Ishtiaque001?style=for-the-badge&color=00FF9C&labelColor=0D1117&logo=github" />
+
+<img src="https://img.shields.io/github/stars/Ishtiaque001?affiliations=OWNER&style=for-the-badge&color=00D9FF&labelColor=0D1117&logo=github" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ishtiaque001&theme=github_dark" alt="Profile Details" />
+
+<br/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ishtiaque001&theme=github_dark" alt="GitHub Stats" />
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ishtiaque001&theme=github_dark" alt="Languages" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=Ishtiaque001&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C" alt="Contribution Streak" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&bg_color=0D1117&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+
+</div>
+
+---
+
+<sub>SEC.06 // AUTOMATED CONTRIBUTION GRID</sub>
+
+# EVERY COMMIT COUNTS.
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake.svg"
-    width="100%" alt="Contribution Snake" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/Ishtiaque001/Ishtiaque001/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="Contribution Snake"
+  />
 </picture>
+
+<sub>Automatically generated using GitHub Actions.</sub>
 
 </div>
 
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>SEC.07 // ROOT SHELL INTERFACE</sub>
+
+# ACCESS THE TERMINAL.
+
+<details>
+<summary><b><code>[ CLICK TO INITIALIZE TERMINAL ]</code></b></summary>
+
+<br/>
+
+```text
+ishtiaque@developer:~$ initialize
+
+[ OK ] Loading developer identity...
+[ OK ] Loading development environment...
+[ OK ] Loading DevOps learning modules...
+[ OK ] Establishing GitHub connection...
+
+ishtiaque@developer:~$ cat profile.json
+
+{
+    "name": "Ishtiaque Mahmud",
+    "username": "Ishtiaque001",
+    "focus": [
+        "Software Development",
+        "DevOps"
+    ],
+    "interests": [
+        "Full Stack Development",
+        "Automation",
+        "Cloud Infrastructure",
+        "System Design"
+    ],
+    "status": "Continuous Learning"
+}
+
+ishtiaque@developer:~$ current_mission
+
+> Build useful software.
+> Understand infrastructure.
+> Automate repetitive processes.
+> Improve one commit at a time.
+
+ishtiaque@developer:~$ exit
+
+Connection closed.
+```
+
+</details>
+
+---
+
+<sub>SEC.08 // ESTABLISH CONNECTION</sub>
+
+# LET'S BUILD SOMETHING TOGETHER.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ishtiaque-mahmud/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
+</a>
+
+<a href="https://github.com/Ishtiaque001">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-00FF9C?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+</a>
+
+<br/><br/>
+
+### BUILD. AUTOMATE. DEPLOY. REPEAT.
+
+<sub>EVERY COMMIT IS A STEP FORWARD.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F73,100:00FF9C&height=120&section=footer" alt="Footer" />
+
+</div>
