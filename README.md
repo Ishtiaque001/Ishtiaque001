@@ -38,7 +38,7 @@
 
 </div>
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.01 // DEVELOPER IDENTITY</sub>
 
@@ -71,7 +71,7 @@ move from development to production.
 - Interested in automation and CI/CD.
 - Open to collaboration and innovative projects.
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.02 // TECHNOLOGY ARSENAL</sub>
 
@@ -113,7 +113,7 @@ move from development to production.
 
 </div>
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.03 // INFRASTRUCTURE & AUTOMATION</sub>
 
@@ -269,7 +269,7 @@ flowchart LR
 
 </div>
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.05 // LIVE SYSTEM TELEMETRY</sub>
 
@@ -300,8 +300,7 @@ flowchart LR
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&bg_color=0D1117&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
 
 </div>
-
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.06 // AUTOMATED CONTRIBUTION GRID</sub>
 
@@ -329,7 +328,7 @@ flowchart LR
 
 </div>
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.07 // ROOT SHELL INTERFACE</sub>
 
@@ -380,7 +379,7 @@ Connection closed.
 
 </details>
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
 
 <sub>SEC.08 // ESTABLISH CONNECTION</sub>
 
