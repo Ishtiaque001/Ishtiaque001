@@ -1,17 +1,16 @@
-
 <!-- ISHTIAQUE.EXE // DEVELOPER & DEVOPS LAB -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F73,100:00FF9C&height=230&section=header&text=ISHTIAQUE.EXE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20DevOps&descAlignY=60&descSize=18" alt="Hero Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:005F73,100:00FF9C&amp;height=230&amp;section=header&amp;text=ISHTIAQUE.EXE&amp;fontSize=55&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Development%20%7C%20DevOps&amp;descAlignY=60&amp;descSize=18" alt="Hero Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Initializing+System...;Welcome+to+My+Digital+Workspace;Software+Development+Enthusiast;Exploring+DevOps+and+Automation;Build.+Automate.+Deploy.+Repeat." alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=00FF9C&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Initializing+System...;Welcome+to+My+Digital+Workspace;Software+Development+Enthusiast;Exploring+DevOps+and+Automation;Build.+Automate.+Deploy.+Repeat." alt="Typing Animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF9C?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF9C?style=for-the-badge&amp;labelColor=0D1117" alt="SYSTEM ONLINE" />
 
-<img src="https://komarev.com/ghpvc/?username=Ishtiaque001&color=00b894&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Ishtiaque001&amp;color=00b894&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
 
@@ -38,40 +37,20 @@
 
 </div>
 
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.01 // DEVELOPER IDENTITY</sub>
 
-<img src="./assets/identity-card.svg" width="100%" alt="Developer Identity Card" />
+## THE HUMAN BEHIND THE CODE.
 
-# THE HUMAN BEHIND THE CODE.
-
-```text
-$ whoami
-
-Name       : Ishtiaque Mahmud
-Focus      : Software Development
-Learning   : DevOps Fundamentals
-Mindset    : Continuous Improvement
-Status     : ONLINE
-
-$ current_mission
-
-> Build useful software.
-> Explore infrastructure and automation.
-> Learn something new every day.
-```
-
-I am passionate about software development,
-problem-solving, and understanding how applications
-move from development to production.
+<img src="./assets/identity-card.svg" width="100%" alt="Ishtiaque Mahmud — Software Development enthusiast and DevOps learner. Continuous improvement, automation and collaboration." />
 
 - Exploring full-stack development.
 - Currently learning DevOps fundamentals.
 - Interested in automation and CI/CD.
 - Open to collaboration and innovative projects.
 
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.02 // TECHNOLOGY ARSENAL</sub>
 
@@ -81,39 +60,39 @@ move from development to production.
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,ts,php&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,ts,php&amp;theme=dark" alt="Languages" />
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs&amp;theme=dark" alt="Frontend" />
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,npm&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,npm&amp;theme=dark" alt="Backend" />
 
 ### Database & Data Technologies
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+<img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SQL_SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL_SERVER-CC2927?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL SERVER" />
 
-<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NUMPY" />
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,powershell,arduino&theme=dark" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,powershell,arduino&amp;theme=dark" alt="Tools" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/OPENGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
+<img src="https://img.shields.io/badge/OPENGL-5586A4?style=for-the-badge&amp;logo=opengl&amp;logoColor=white" alt="OPENGL" />
 
-<img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="CISCO" />
 
 </div>
 
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.03 // INFRASTRUCTURE & AUTOMATION</sub>
 
@@ -126,11 +105,11 @@ move from development to production.
 
 ### Current Learning Stack
 
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,githubactions&theme=dark" alt="DevOps Learning" />
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,githubactions&amp;theme=dark" alt="DevOps Learning" />
 
 ### Future Learning Goals
 
-<img src="https://skillicons.dev/icons?i=kubernetes,terraform,jenkins,aws,nginx,prometheus,grafana&theme=dark" alt="Future Learning" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,aws,nginx,prometheus,grafana&amp;theme=dark" alt="Future Learning" />
 
 </div>
 
@@ -166,7 +145,7 @@ flowchart LR
     class A,B,C,D,E,F pipeline
 ```
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.04 // PROJECT EXHIBITION ARCHIVE</sub>
 
@@ -183,7 +162,7 @@ flowchart LR
 <p>A project focused on E-Rickshaw monitoring and control.</p>
 
 <a href="https://github.com/Ishtiaque001/E-Rickshaw-Monitoring-and-Control-Platform">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
 </a>
 
 </td>
@@ -196,7 +175,7 @@ flowchart LR
 <p>My personal portfolio and developer identity on the web.</p>
 
 <a href="https://github.com/Ishtiaque001/Portfolio">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
 </a>
 
 </td>
@@ -212,7 +191,7 @@ flowchart LR
 <p>A software project centered around a car rental system.</p>
 
 <a href="https://github.com/Ishtiaque001/Car-Rental-System">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
 </a>
 
 </td>
@@ -225,7 +204,7 @@ flowchart LR
 <p>A simulation-focused development project.</p>
 
 <a href="https://github.com/Ishtiaque001/project_simulator_G5">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
 </a>
 
 </td>
@@ -241,7 +220,7 @@ flowchart LR
 <p>Exploring advanced web development concepts.</p>
 
 <a href="https://github.com/Ishtiaque001/Advance-WebTech">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
 </a>
 
 </td>
@@ -254,7 +233,7 @@ flowchart LR
 <p>A collection of software development exercises and experiments.</p>
 
 <a href="https://github.com/Ishtiaque001/software-lab">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
 </a>
 
 </td>
@@ -264,12 +243,12 @@ flowchart LR
 <div align="center">
 
 <a href="https://github.com/Ishtiaque001?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" />
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=00FF9C" alt="EXPLORE ALL REPOSITORIES" />
 </a>
 
 </div>
 
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.05 // LIVE SYSTEM TELEMETRY</sub>
 
@@ -277,30 +256,31 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/Ishtiaque001?style=for-the-badge&color=00FF9C&labelColor=0D1117&logo=github" />
+<img src="https://img.shields.io/github/followers/Ishtiaque001?style=for-the-badge&amp;color=00FF9C&amp;labelColor=0D1117&amp;logo=github" alt="GitHub followers" />
 
-<img src="https://img.shields.io/github/stars/Ishtiaque001?affiliations=OWNER&style=for-the-badge&color=00D9FF&labelColor=0D1117&logo=github" />
+<img src="https://img.shields.io/github/stars/Ishtiaque001?affiliations=OWNER&amp;style=for-the-badge&amp;color=00D9FF&amp;labelColor=0D1117&amp;logo=github" alt="GitHub stars" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ishtiaque001&theme=github_dark" alt="Profile Details" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ishtiaque001&amp;theme=github_dark" alt="Profile Details" />
 
 <br/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ishtiaque001&theme=github_dark" alt="GitHub Stats" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ishtiaque001&amp;theme=github_dark" alt="GitHub Stats" />
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ishtiaque001&theme=github_dark" alt="Languages" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=Ishtiaque001&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C" alt="Contribution Streak" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ishtiaque001&amp;theme=github_dark" alt="Languages" />
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&bg_color=0D1117&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=Ishtiaque001&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=00FF9C&amp;fire=00D9FF&amp;currStreakLabel=00FF9C" alt="Contribution Streak" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&amp;bg_color=0D1117&amp;color=00FF9C&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="Activity Graph" />
 
 </div>
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.06 // AUTOMATED CONTRIBUTION GRID</sub>
 
@@ -328,7 +308,7 @@ flowchart LR
 
 </div>
 
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.07 // ROOT SHELL INTERFACE</sub>
 
@@ -379,7 +359,7 @@ Connection closed.
 
 </details>
 
-<img src="./assets/divider-cyber.svg" width="100%" alt="Cyberpunk Divider" />
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <sub>SEC.08 // ESTABLISH CONNECTION</sub>
 
@@ -388,11 +368,11 @@ Connection closed.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ishtiaque-mahmud/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=0D1117" alt="LINKEDIN CONNECT" />
 </a>
 
 <a href="https://github.com/Ishtiaque001">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-00FF9C?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=0D1117" alt="GITHUB FOLLOW" />
 </a>
 
 <br/><br/>
@@ -401,6 +381,6 @@ Connection closed.
 
 <sub>EVERY COMMIT IS A STEP FORWARD.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F73,100:00FF9C&height=120&section=footer" alt="Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:005F73,100:00FF9C&amp;height=120&amp;section=footer" alt="Footer" />
 
 </div>
