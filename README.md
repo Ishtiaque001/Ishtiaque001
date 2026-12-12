@@ -16,6 +16,14 @@
 
 <br/><br/>
 
+<!-- PORTFOLIO WEBSITE -->
+
+<a href="https://ishtiaque001.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT_LIVE_WEBSITE-00FF9C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=0D1117" alt="Visit My Portfolio" />
+</a>
+
+<br/><br/>
+
 <!-- DIGITAL IDENTITY -->
 
 <sub>SEC.00 // DIGITAL IDENTITY INITIALIZED</sub>
@@ -96,7 +104,7 @@
 
 <img src="https://img.shields.io/badge/OPENGL-5586A4?style=for-the-badge&amp;logo=opengl&amp;logoColor=white" alt="OPENGL" />
 
-<img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="CISCO" />
+<img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&amp;logo=cisco&amp;logoColor=black" alt="CISCO" />
 
 </div>
 
@@ -185,7 +193,7 @@ flowchart LR
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&amp;bg_color=0D1117&amp;color=00FF9C&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&amp;bg_color=0D1117&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="Activity Graph" />
 
 </div>
 
@@ -288,6 +296,10 @@ Connection closed.
 
 <a href="https://github.com/Ishtiaque001">
 <img src="https://img.shields.io/badge/GITHUB-FOLLOW-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=0D1117" alt="GITHUB FOLLOW" />
+</a>
+
+<a href="https://ishtiaque001.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-00D9FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=0D1117" alt="Portfolio" />
 </a>
 
 <br/><br/>
