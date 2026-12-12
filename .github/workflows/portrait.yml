@@ -1,0 +1,108 @@
+
+name: Generate ASCII Portrait
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-portrait:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install Pillow
+          sudo apt-get install -y fonts-dejavu-core
+
+      - name: Download profile photo
+        run: |
+          if [ -f assets/profile.jpg ]; then
+            cp assets/profile.jpg /tmp/portrait.png
+          else
+            curl -fL https://github.com/Ishtiaque001.png -o /tmp/portrait.png
+          fi
+
+      - name: Generate ASCII portrait
+        run: |
+          mkdir -p assets
+
+          python <<'PY'
+          from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+          chars = " .:-=+*#%@"
+
+          cols = 110
+          rows = 55
+          cw = 8
+          ch = 14
+
+          image = Image.open("/tmp/portrait.png")
+          image = ImageOps.exif_transpose(image)
+          image = image.convert("L")
+          image = ImageOps.fit(image, (cols*cw, rows*ch))
+          image = ImageOps.autocontrast(image)
+          image = image.resize((cols, rows))
+
+          font = ImageFont.truetype(
+              "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+              13
+          )
+
+          def render(reveal):
+              canvas = Image.new("RGB", (cols*cw, rows*ch), "#080D12")
+              draw = ImageDraw.Draw(canvas)
+
+              for y in range(min(reveal, rows)):
+                  for x in range(cols):
+                      pixel = image.getpixel((x, y))
+                      char = chars[pixel*(len(chars)-1)//255]
+
+                      color = (
+                          int(pixel*0.15),
+                          pixel,
+                          int(pixel*0.65)
+                      )
+
+                      draw.text(
+                          (x*cw, y*ch),
+                          char,
+                          font=font,
+                          fill=color
+                      )
+
+              return canvas
+
+          frames = [render(r) for r in range(0, rows, 2)]
+          frames.append(render(rows))
+
+          frames[-1].save("assets/ascii-portrait.png")
+
+          frames[0].save(
+              "assets/ascii-portrait.gif",
+              save_all=True,
+              append_images=frames[1:],
+              duration=[70]*(len(frames)-1)+[3000],
+              loop=0,
+              optimize=True
+          )
+          PY
+
+      - name: Commit generated portrait
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/ascii-portrait.png assets/ascii-portrait.gif
+          git diff --cached --quiet || git commit -m "Generate animated ASCII portrait"
+          git push
