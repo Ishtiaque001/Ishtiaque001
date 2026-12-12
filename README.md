@@ -3,24 +3,15 @@
 
 <div align="center">
 
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:005F73,100:00FF9C&amp;height=230&amp;section=header&amp;text=ISHTIAQUE.EXE&amp;fontSize=55&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Development%20%7C%20DevOps&amp;descAlignY=60&amp;descSize=18" alt="Hero Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=00FF9C&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Initializing+System...;Welcome+to+My+Digital+Workspace;Software+Development+Enthusiast;Exploring+DevOps+and+Automation;Build.+Automate.+Deploy.+Repeat." alt="Typing Animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF9C?style=for-the-badge&amp;labelColor=0D1117" alt="SYSTEM ONLINE" />
-
-<img src="https://komarev.com/ghpvc/?username=Ishtiaque001&amp;color=00b894&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile views" />
-
-<br/><br/>
-
 <!-- PORTFOLIO WEBSITE -->
 
-<a href="https://ishtiaque001.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT_LIVE_WEBSITE-00FF9C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=0D1117" alt="Visit My Portfolio" />
-</a>
+<a href="https://ishtiaque001.github.io/Portfolio/"><img height="45" src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-008F72?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit My Portfolio" /></a>
 
 <br/><br/>
 
@@ -193,7 +184,7 @@ flowchart LR
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&amp;bg_color=0D1117&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishtiaque001&amp;bg_color=0D1117&amp;color=00FF9C&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="Activity Graph" />
 
 </div>
 
@@ -290,17 +281,13 @@ Connection closed.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ishtiaque-mahmud/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=0D1117" alt="LINKEDIN CONNECT" />
-</a>
+<br/>
 
-<a href="https://github.com/Ishtiaque001">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=0D1117" alt="GITHUB FOLLOW" />
-</a>
-
-<a href="https://ishtiaque001.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-00D9FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=0D1117" alt="Portfolio" />
-</a>
+<a href="https://www.linkedin.com/in/ishtiaque-mahmud/"><img height="38" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/Ishtiaque001"><img height="38" src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub" /></a>
+&nbsp;
+<a href="https://ishtiaque001.github.io/Portfolio/"><img height="38" src="https://img.shields.io/badge/PORTFOLIO-007F9E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit My Portfolio" /></a>
 
 <br/><br/>
 
