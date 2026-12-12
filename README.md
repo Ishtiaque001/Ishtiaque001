@@ -1,3 +1,4 @@
+
 <!-- ISHTIAQUE.EXE // DEVELOPER & DEVOPS LAB -->
 
 <div align="center">
@@ -13,6 +14,8 @@
 <img src="https://komarev.com/ghpvc/?username=Ishtiaque001&amp;color=00b894&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
+
+<!-- DIGITAL IDENTITY -->
 
 <sub>SEC.00 // DIGITAL IDENTITY INITIALIZED</sub>
 
@@ -39,6 +42,8 @@
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
+<!-- DEVELOPER IDENTITY -->
+
 <sub>SEC.01 // DEVELOPER IDENTITY</sub>
 
 ## THE HUMAN BEHIND THE CODE.
@@ -51,6 +56,8 @@
 - Open to collaboration and innovative projects.
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
+
+<!-- TECHNOLOGY ARSENAL -->
 
 <sub>SEC.02 // TECHNOLOGY ARSENAL</sub>
 
@@ -93,6 +100,8 @@
 </div>
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
+
+<!-- DEVOPS LABORATORY -->
 
 <sub>SEC.03 // INFRASTRUCTURE & AUTOMATION</sub>
 
@@ -147,110 +156,9 @@ flowchart LR
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
-<sub>SEC.04 // PROJECT EXHIBITION ARCHIVE</sub>
+<!-- GITHUB STATISTICS -->
 
-# FROM IDEAS TO IMPLEMENTATION.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<code>01 // MONITORING PLATFORM</code>
-
-<h3>E-Rickshaw Monitoring & Control</h3>
-
-<p>A project focused on E-Rickshaw monitoring and control.</p>
-
-<a href="https://github.com/Ishtiaque001/E-Rickshaw-Monitoring-and-Control-Platform">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<code>02 // PERSONAL PORTFOLIO</code>
-
-<h3>Developer Portfolio</h3>
-
-<p>My personal portfolio and developer identity on the web.</p>
-
-<a href="https://github.com/Ishtiaque001/Portfolio">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<code>03 // SOFTWARE APPLICATION</code>
-
-<h3>Car Rental System</h3>
-
-<p>A software project centered around a car rental system.</p>
-
-<a href="https://github.com/Ishtiaque001/Car-Rental-System">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<code>04 // SIMULATION</code>
-
-<h3>Project Simulator G5</h3>
-
-<p>A simulation-focused development project.</p>
-
-<a href="https://github.com/Ishtiaque001/project_simulator_G5">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<code>05 // WEB ENGINEERING</code>
-
-<h3>Advanced Web Technology</h3>
-
-<p>Exploring advanced web development concepts.</p>
-
-<a href="https://github.com/Ishtiaque001/Advance-WebTech">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00FF9C?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<code>06 // ENGINEERING LAB</code>
-
-<h3>Software Laboratory</h3>
-
-<p>A collection of software development exercises and experiments.</p>
-
-<a href="https://github.com/Ishtiaque001/software-lab">
-<img src="https://img.shields.io/badge/INSPECT_REPOSITORY-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="INSPECT REPOSITORY" />
-</a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/Ishtiaque001?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=00FF9C" alt="EXPLORE ALL REPOSITORIES" />
-</a>
-
-</div>
-
-<img src="./assets/divider-cyber.svg" width="100%" alt="" />
-
-<sub>SEC.05 // LIVE SYSTEM TELEMETRY</sub>
+<sub>SEC.04 // LIVE SYSTEM TELEMETRY</sub>
 
 # GITHUB PERFORMANCE MATRIX.
 
@@ -282,7 +190,9 @@ flowchart LR
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
-<sub>SEC.06 // AUTOMATED CONTRIBUTION GRID</sub>
+<!-- CONTRIBUTION SNAKE -->
+
+<sub>SEC.05 // AUTOMATED CONTRIBUTION GRID</sub>
 
 # EVERY COMMIT COUNTS.
 
@@ -310,7 +220,9 @@ flowchart LR
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
-<sub>SEC.07 // ROOT SHELL INTERFACE</sub>
+<!-- SECRET TERMINAL -->
+
+<sub>SEC.06 // ROOT SHELL INTERFACE</sub>
 
 # ACCESS THE TERMINAL.
 
@@ -323,7 +235,7 @@ flowchart LR
 ishtiaque@developer:~$ initialize
 
 [ OK ] Loading developer identity...
-[ OK ] Loading development environment...
+[ OK ] Initializing development environment...
 [ OK ] Loading DevOps learning modules...
 [ OK ] Establishing GitHub connection...
 
@@ -361,7 +273,9 @@ Connection closed.
 
 <img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
-<sub>SEC.08 // ESTABLISH CONNECTION</sub>
+<!-- SOCIAL CONNECTIONS -->
+
+<sub>SEC.07 // ESTABLISH CONNECTION</sub>
 
 # LET'S BUILD SOMETHING TOGETHER.
 
