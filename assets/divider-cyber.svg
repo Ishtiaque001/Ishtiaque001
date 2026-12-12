@@ -1,26 +1,10 @@
-
-<svg width="1200" height="70" viewBox="0 0 1200 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="70" fill="#0D1117"/>
-
-  <line x1="40" y1="35" x2="300" y2="35" stroke="#00FF9C" stroke-width="2"/>
-  <line x1="900" y1="35" x2="1160" y2="35" stroke="#00FF9C" stroke-width="2"/>
-
-  <line x1="320" y1="35" x2="470" y2="35" stroke="#00D9FF" stroke-width="1.5" stroke-dasharray="10 8"/>
-  <line x1="730" y1="35" x2="880" y2="35" stroke="#00D9FF" stroke-width="1.5" stroke-dasharray="10 8"/>
-
-  <circle cx="510" cy="35" r="4" fill="#00FF9C"/>
-  <circle cx="530" cy="35" r="4" fill="#00D9FF"/>
-  <circle cx="550" cy="35" r="4" fill="#00FF9C"/>
-  <circle cx="570" cy="35" r="4" fill="#00D9FF"/>
-  <circle cx="590" cy="35" r="4" fill="#00FF9C"/>
-  <circle cx="610" cy="35" r="4" fill="#00D9FF"/>
-  <circle cx="630" cy="35" r="4" fill="#00FF9C"/>
-  <circle cx="650" cy="35" r="4" fill="#00D9FF"/>
-  <circle cx="670" cy="35" r="4" fill="#00FF9C"/>
-  <circle cx="690" cy="35" r="4" fill="#00D9FF"/>
-
-  <rect x="480" y="26" width="240" height="18" rx="9" stroke="#00FF9C" stroke-width="1.2"/>
-  <text x="600" y="39" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13">
-    // SECTION BREAK //
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" fill="none">
+  <defs><linearGradient id="beam"><stop stop-color="#00FF9C" stop-opacity=".15"/><stop offset=".6" stop-color="#00FF9C"/><stop offset="1" stop-color="#00D9FF"/></linearGradient></defs>
+  <path d="M24 24H430L446 8H520" stroke="url(#beam)" stroke-width="2"/>
+  <path d="M1176 24H770L754 8H680" stroke="url(#beam)" stroke-width="2"/>
+  <path d="M24 31H405M795 31H1176" stroke="#00D9FF" stroke-opacity=".45" stroke-width="1" stroke-dasharray="8 8"/>
+  <path d="M539 14H661L671 24L661 34H539L529 24Z" fill="#0D1117" stroke="#00FF9C" stroke-width="1.5"/>
+  <text x="600" y="28.5" text-anchor="middle" fill="#C9FFF0" font-family="monospace" font-size="13" letter-spacing="1">// NEXT //</text>
+  <circle cx="510" cy="24" r="3" fill="#00D9FF"/><circle cx="690" cy="24" r="3" fill="#00D9FF"/>
+  <circle cx="24" cy="24" r="3" fill="#00FF9C"/><circle cx="1176" cy="24" r="3" fill="#00FF9C"/>
 </svg>
